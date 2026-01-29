@@ -1,0 +1,16 @@
+eclipse.preferences.version=1
+encoding//src/main/webapp/admin/bookings.jsp=UTF-8
+encoding//src/main/webapp/admin/cars.jsp=UTF-8
+encoding//src/main/webapp/admin/consumers.jsp=UTF-8
+encoding//src/main/webapp/admin/dashboard.jsp=UTF-8
+encoding//src/main/webapp/admin/pending_providers.jsp=UTF-8
+encoding//src/main/webapp/admin/providers.jsp=UTF-8
+encoding//src/main/webapp/consumer/book_car.jsp=UTF-8
+encoding//src/main/webapp/consumer/register.jsp=UTF-8
+encoding//src/main/webapp/consumer/search_cars.jsp=UTF-8
+encoding//src/main/webapp/consumer/view_bookings.jsp=UTF-8
+encoding//src/main/webapp/provider/add_car.jsp=UTF-8
+encoding//src/main/webapp/provider/register.jsp=UTF-8
+encoding//src/main/webapp/provider/view_bookings.jsp=UTF-8
+encoding//src/main/webapp/provider/view_cars.jsp=UTF-8
+encoding/<project>=UTF-8
